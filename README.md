@@ -23,7 +23,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/douyin-downloader.git
+git clone https://github.com/yanghongm/douyin-downloader.git
 cd douyin-downloader
 
 # 安装依赖
